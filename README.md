@@ -10,7 +10,6 @@
 | Entregable | Enlace |
 |---|---|
 | Aplicación Shiny (shinyapps.io) | **[https://jorgefloresv75.shinyapps.io/shiny_gapminder/](https://jorgefloresv75.shinyapps.io/shiny_gapminder/)** |
-| Dashboard interactivo (RPubs) | *(pendiente: agregar enlace de RPubs tras publicar)* |
 | Video descriptivo | [`video/Video_Gapminder_Peru.mp4`](video/Video_Gapminder_Peru.mp4) |
 | Presentación | [`presentacion/Gapminder_Peru_Posgrado.pptx`](presentacion/Gapminder_Peru_Posgrado.pptx) |
 | Código R completo (un solo archivo) | [`codigo_R/Codigo_R_Gapminder_Peru_completo.txt`](codigo_R/Codigo_R_Gapminder_Peru_completo.txt) |
