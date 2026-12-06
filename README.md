@@ -1,4 +1,4 @@
-# Convergencia sanitaria sin convergencia económica: el Perú frente a Latinoamérica y los países andinos (1952–2007)
+# Gapminder: el Perú frente a Latinoamérica y los países andinos (1952–2007)
 
 **Autor:** Flores Velazque, Jorge Rubén
 **Curso:** Herramientas Informáticas · **Docente:** Joel Turco Quinto
